@@ -20,9 +20,9 @@
 
 把摄像头采集、GPU 推理和界面显示分开，让实时画面和考勤记录并行更新。架构文档包含摄像头断线恢复、陌生人抓拍去重和性能实测。
 
-### [嵌入式开发实践](https://github.com/voidleap-dev/embedded-projects)
+### [ESP32 四足仿生机器人](https://github.com/voidleap-dev/embedded-projects)
 
-记录 ESP32 四足机器人团队项目中的设备控制与调试，以及 51 单片机、STM32 点阵 LED 自学练习中的外设驱动和故障定位。
+团队课程项目。用手机浏览器控制机器人的步态与转向，记录舵机标定、联动时的供电排查和超声波避障。
 
 ## 联系
 
