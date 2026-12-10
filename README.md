@@ -23,7 +23,3 @@
 ### [ESP32 四足仿生机器人](https://github.com/voidleap-dev/embedded-projects)
 
 团队课程项目。用手机浏览器控制机器人的步态与转向，记录舵机标定、联动时的供电排查和超声波避障。
-
-## 联系
-
-3393949270@qq.com
